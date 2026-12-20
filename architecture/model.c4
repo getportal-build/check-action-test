@@ -1,0 +1,11 @@
+specification {
+  element system
+  element service
+}
+model {
+  shop = system 'Shop' {
+    web = service 'Web'
+    api = service 'API'
+    web -> api 'calls'
+  }
+}
